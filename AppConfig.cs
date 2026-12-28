@@ -12,9 +12,9 @@ public sealed class AppConfig
     public int DailyOffHour { get; set; } = 22;
     public int DailyOffMinute { get; set; } = 0;
 
-    // 开灯后默认应用的参数（按用户要求：亮度 100%，色温 40%）
+    // 开灯后默认应用的参数（亮度 100%，色温 50%）
     public int DefaultBrightness { get; set; } = 100;
-    public int DefaultColorTemp { get; set; } = 40;
+    public int DefaultColorTemp { get; set; } = 50;
 
     // 持久化协议状态，避免重启软件后与固件去重标志冲突
     public byte LastUpdateFlag { get; set; } = 2;

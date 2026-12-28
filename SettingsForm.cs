@@ -188,7 +188,7 @@ public sealed class SettingsForm : Form
 
         _lblColorTempVal = new Label
         {
-            Text = "40% · 4800K",
+            Text = "50% · 4500K",
             ForeColor = AccentCyan,
             Font = new Font("Microsoft YaHei UI", 9.5f, FontStyle.Bold),
             Location = new Point(326, 94),
@@ -203,13 +203,13 @@ public sealed class SettingsForm : Form
             Size = new Size(440, 26),
             Minimum = 0,
             Maximum = 100,
-            Value = 40,
+            Value = 50,
             Mode = SmoothSliderMode.ColorTemp
         };
         cardLight.Controls.Add(_sldColorTemp);
 
         // 4 个快捷场景预设按钮（0%=6000K 冷白 -> 100%=3000K 暖光）
-        AddPresetButton(cardLight, "默认工作", 16, 150, 104, () => ApplyPresetUi("默认工作", 100, 40));
+        AddPresetButton(cardLight, "默认工作", 16, 150, 104, () => ApplyPresetUi("默认工作", 100, 50));
         AddPresetButton(cardLight, "柔和护眼", 128, 150, 104, () => ApplyPresetUi("柔和护眼", 65, 70));
         AddPresetButton(cardLight, "夜间微光", 240, 150, 104, () => ApplyPresetUi("夜间微光", 25, 85));
         AddPresetButton(cardLight, "清冷提神", 352, 150, 104, () => ApplyPresetUi("清冷提神", 100, 15));

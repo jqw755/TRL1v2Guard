@@ -28,7 +28,10 @@ AssertEqual("00-07-FF-5A-A5-94-01-FF-92", BitConverter.ToString(repColor40Flag1,
 // 2. 色温 6000K-3000K 线性映射（0%=冷白6000K，100%=暖光3000K）
 AssertEqual(6000, GuardRules.ColorTempPercentToKelvin(0), "ColorTemp 0% -> 6000K");
 AssertEqual(4800, GuardRules.ColorTempPercentToKelvin(40), "ColorTemp 40% -> 4800K");
+AssertEqual(4500, GuardRules.ColorTempPercentToKelvin(50), "ColorTemp 50% -> 4500K");
 AssertEqual(3000, GuardRules.ColorTempPercentToKelvin(100), "ColorTemp 100% -> 3000K");
+AssertEqual(50, new AppConfig().DefaultColorTemp, "DefaultColorTemp is 50%");
+AssertEqual(100, new AppConfig().DefaultBrightness, "DefaultBrightness is 100%");
 AssertEqual(6000, GuardRules.ColorTempPercentToKelvin(-10), "ColorTemp clamp low");
 AssertEqual(3000, GuardRules.ColorTempPercentToKelvin(150), "ColorTemp clamp high");
 
