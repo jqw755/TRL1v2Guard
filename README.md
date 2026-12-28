@@ -1,4 +1,4 @@
-# TRL1v2Guard — 雷神屏幕挂灯 L1 v2 守护与无级调光助手
+# TRL1v2守护与无级调光助手
 
 适用于 **雷神（ThundeRobot）屏幕挂灯 L1 v2**（WCH CH9326 HID 方案，`VID 0x1A86 / PID 0xE010`）的 Windows 轻量后台托盘工具，无需打开官方网页驱动即可完成无级调光与自动关灯守护。
 
